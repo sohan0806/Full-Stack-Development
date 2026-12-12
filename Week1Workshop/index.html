@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduPulse | Student Learning Resource Platform</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ================= HEADER & NAVIGATION ================= -->
+  <header class="site-header">
+    <div class="brand">
+      <span class="brand-logo" aria-hidden="true">EP</span>
+      <div>
+        <h1>EduPulse</h1>
+        <p class="tagline">Open Academic Hub for Computing Students</p>
+      </div>
+    </div>
+
+    <nav class="main-nav" aria-label="Primary Navigation">
+      <ul>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#multimedia">Multimedia</a></li>
+        <li><a href="#resources">Study Guides</a></li>
+        <li><a href="#roadmap">Study Plan</a></li>
+        <li><a href="#sidebar-info">Announcements</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section class="hero" aria-labelledby="hero-heading">
+    <div class="hero-content">
+      <h2 id="hero-heading">Master Full-Stack Fundamentals at Your Own Pace</h2>
+      <p>
+        Access curated lecture notes, visual diagrams, recorded walkthroughs, and audio
+        revision summaries designed to help you excel in your coursework.
+      </p>
+      <div class="hero-actions">
+        <a href="#courses" class="btn btn-primary">Explore Modules</a>
+        <a href="#resources" class="btn btn-secondary">Browse Cheat Sheets</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MAIN + SIDEBAR GRID LAYOUT ================= -->
+  <div class="page-layout">
+    <main>
+
+      <!-- SECTION 1: COURSES (CSS GRID WITH SPANNING) -->
+      <section id="courses" class="content-section">
+        <div class="section-header">
+          <h2>Featured Learning Modules</h2>
+          <p>Structured tracks covering web development, databases, and core computer science.</p>
+        </div>
+
+        <div class="course-grid">
+          <!-- Featured card spans 2 columns on desktop -->
+          <article class="course-card featured">
+            <img
+              src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80"
+              alt="Laptop displaying clean HTML and CSS source code on a study desk"
+            />
+            <div class="card-body">
+              <div class="tag-list">
+                <span class="tag">Featured</span>
+                <span class="tag">HTML5 &amp; CSS3</span>
+                <span class="tag">6 Weeks</span>
+              </div>
+              <h3>Responsive Web Design &amp; Modern Layouts</h3>
+              <p>
+                Learn semantic HTML architecture, Flexbox alignment, CSS Grid page layouts,
+                and mobile-first media queries through hands-on weekly projects.
+              </p>
+              <a href="#resources" class="card-link">Open Module Notes &rarr;</a>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <img
+              src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=600&q=80"
+              alt="Close-up of programming logic and syntax highlighted on a dark monitor"
+            />
+            <div class="card-body">
+              <div class="tag-list">
+                <span class="tag">Algorithms</span>
+                <span class="tag">4 Weeks</span>
+              </div>
+              <h3>Data Structures Essentials</h3>
+              <p>
+                Understand arrays, linked lists, stacks, queues, and Big-O complexity
+                with step-by-step visual traces.
+              </p>
+              <a href="#resources" class="card-link">View Notes &rarr;</a>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <img
+              src="https://images.unsplash.com/photo-1544383835-bda2bc66a55d?auto=format&fit=crop&w=600&q=80"
+              alt="Server racks representing relational database architecture and storage"
+            />
+            <div class="card-body">
+              <div class="tag-list">
+                <span class="tag">SQL</span>
+                <span class="tag">5 Weeks</span>
+              </div>
+              <h3>Database Modeling &amp; SQL</h3>
+              <p>
+                Design normalized ER diagrams and write efficient JOIN, GROUP BY, and
+                subquery statements for real-world datasets.
+              </p>
+              <a href="#resources" class="card-link">View Notes &rarr;</a>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <img
+              src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=600&q=80"
+              alt="Group of university students collaborating around laptops on a software project"
+            />
+            <div class="card-body">
+              <div class="tag-list">
+                <span class="tag">Git &amp; Linux</span>
+                <span class="tag">3 Weeks</span>
+              </div>
+              <h3>Version Control &amp; Server Deployment</h3>
+              <p>
+                Master Git branching, SSH keys, and deploying static websites to remote
+                Linux servers via SCP.
+              </p>
+              <a href="#resources" class="card-link">View Notes &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECTION 2: MULTIMEDIA (FIGURE, VIDEO, AUDIO) -->
+      <section id="multimedia" class="content-section">
+        <div class="section-header">
+          <h2>Multimedia Learning Hub</h2>
+          <p>Watch workshop walkthroughs, review visual references, and listen to quick audio recaps.</p>
+        </div>
+
+        <figure class="featured-figure">
+          <img
+            src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1000&q=80"
+            alt="Developer workspace setup with a laptop showing a responsive web layout preview"
+          />
+          <figcaption>
+            Figure 1: Testing responsive breakpoints across desktop, tablet, and mobile viewports
+            before deploying to the student server.
+          </figcaption>
+        </figure>
+
+        <div class="media-grid">
+          <article class="media-card">
+            <h3>Video Lecture: Semantic HTML &amp; CSS Layouts</h3>
+            <p>A concise overview of structuring accessible webpages and debugging layout grids.</p>
+            <video
+              controls
+              preload="metadata"
+              poster="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=80"
+            >
+              <source
+                src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+                type="video/mp4"
+              />
+              Your browser does not support the HTML5 video element.
+            </video>
+          </article>
+
+          <article class="media-card">
+            <h3>Audio Podcast: 5-Minute Exam Revision</h3>
+            <p>Listen to key takeaways on the CSS Box Model, Flexbox axes, and Grid templates.</p>
+            <audio controls preload="metadata">
+              <source
+                src="https://interactive-examples.mdn.mozilla.net/media/cc0-audio/t-rex-roar.mp3"
+                type="audio/mpeg"
+              />
+              Your browser does not support the HTML5 audio element.
+            </audio>
+            <p class="media-note">
+              Tip: Replace the sample media URLs above with your own local <code>.mp4</code> or
+              <code>.mp3</code> files in a <code>media/</code> folder if required.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECTION 3: STUDY RESOURCES (FLEXBOX CARDS) -->
+      <section id="resources" class="content-section">
+        <div class="section-header">
+          <h2>Quick Study Guides &amp; Cheat Sheets</h2>
+          <p>Concise references you can keep open while coding assignments.</p>
+        </div>
+
+        <div class="resource-flex">
+          <article class="resource-card">
+            <h3>HTML5 Semantic Tag Guide</h3>
+            <p>When to use <code>&lt;section&gt;</code> vs. <code>&lt;article&gt;</code>, plus landmark roles for screen readers.</p>
+            <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element" target="_blank" rel="noopener noreferrer">
+              Read on MDN &rarr;
+            </a>
+          </article>
+
+          <article class="resource-card">
+            <h3>Flexbox Visual Reference</h3>
+            <p>Quick breakdown of main axis vs. cross axis, wrapping, alignment, and spacing with <code>gap</code>.</p>
+            <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_flexible_box_layout" target="_blank" rel="noopener noreferrer">
+              Explore Flexbox &rarr;
+            </a>
+          </article>
+
+          <article class="resource-card">
+            <h3>CSS Grid Layout Patterns</h3>
+            <p>Build 12-column grids, Holy Grail layouts, and responsive card decks with minimal code.</p>
+            <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout" target="_blank" rel="noopener noreferrer">
+              Explore Grid &rarr;
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECTION 4: ORDERED STUDY ROADMAP -->
+      <section id="roadmap" class="content-section">
+        <div class="section-header">
+          <h2>Weekly Workshop Checklist</h2>
+          <p>Follow these steps to complete and verify your weekly lab submission.</p>
+        </div>
+        <ol class="checklist">
+          <li>Sketch a wireframe defining your header, main content, sidebar, and footer regions.</li>
+          <li>Write clean, semantic HTML5 markup and validate it using the W3C Validator.</li>
+          <li>Apply CSS Grid for macro page structure and Flexbox for navigation and inner components.</li>
+          <li>Test responsiveness at Mobile (375px), Tablet (768px), and Desktop (1280px) widths.</li>
+          <li>Deploy your finished directory to the BIC student server using <code>scp</code>.</li>
+        </ol>
+      </section>
+
+    </main>
+
+    <!-- ================= SIDEBAR (ASIDE) ================= -->
+    <aside id="sidebar-info" class="sidebar" aria-label="Academic Updates and Quick Links">
+      <section class="sidebar-widget">
+        <h3>Campus Announcements</h3>
+        <ul class="info-list">
+          <li>
+            <strong>Week 1 Workshop Submission</strong>
+            <span>Deploy your static HTML/CSS site before Friday 11:59 PM.</span>
+          </li>
+          <li>
+            <strong>Peer Code Review Lab</strong>
+            <span>Lab Room 204 &bull; Wednesday, 2:00 PM – 4:00 PM.</span>
+          </li>
+          <li>
+            <strong>Library Study Hours</strong>
+            <span>Extended open hours until 9:00 PM during assessment weeks.</span>
+          </li>
+        </ul>
+      </section>
+
+      <section class="sidebar-widget">
+        <h3>Upcoming Deadlines</h3>
+        <ul class="deadline-list">
+          <li><span>HTML &amp; CSS Portfolio</span> <time datetime="2026-12-11">Dec 11</time></li>
+          <li><span>SQL Lab Exercise 2</span> <time datetime="2026-12-15">Dec 15</time></li>
+          <li><span>UI Wireframe Draft</span> <time datetime="2026-12-18">Dec 18</time></li>
+        </ul>
+      </section>
+
+      <section class="sidebar-widget">
+        <h3>External Academic Links</h3>
+        <ul class="link-list">
+          <li><a href="https://developer.mozilla.org/" target="_blank" rel="noopener noreferrer">MDN Web Docs</a></li>
+          <li><a href="https://validator.w3.org/" target="_blank" rel="noopener noreferrer">W3C HTML Validator</a></li>
+          <li><a href="https://www.w3schools.com/css/" target="_blank" rel="noopener noreferrer">W3Schools CSS Tutorial</a></li>
+          <li><a href="https://cs50.harvard.edu/" target="_blank" rel="noopener noreferrer">CS50 Open Courseware</a></li>
+        </ul>
+      </section>
+    </aside>
+  </div>
+
+  <!-- ================= FOOTER (CSS GRID) ================= -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <h3>EduPulse</h3>
+        <p>
+          A student-built learning resource platform designed with semantic HTML5,
+          Flexbox, and CSS Grid.
+        </p>
+      </div>
+
+      <div>
+        <h4>Quick Navigation</h4>
+        <ul>
+          <li><a href="#courses">Featured Modules</a></li>
+          <li><a href="#multimedia">Multimedia Hub</a></li>
+          <li><a href="#resources">Study Guides</a></li>
+          <li><a href="#roadmap">Workshop Checklist</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Academic Support</h4>
+        <p>Email: support@edupulse.edu.np</p>
+        <p>Office Hours: Sun – Fri, 9:00 AM – 4:00 PM</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 EduPulse Learning Platform. Built for Week 1 Web Workshop.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
